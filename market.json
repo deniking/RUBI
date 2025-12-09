@@ -1,0 +1,15 @@
+{
+  "current_price": 1.71,
+  "history": [
+    0.78,
+    0.88,
+    0.82,
+    1.3,
+    1.55,
+    1.71
+  ],
+  "last_update": "2025-12-09T07:19:51.727142",
+  "last_event": "Империон двигается в боковике, рынок наблюдает. 💠",
+  "last_big_move_time": "",
+  "big_move_cooldown_hours": 6
+}

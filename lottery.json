@@ -1,0 +1,124 @@
+{
+    "-1001258389047": {
+        "2025-340": {
+            "year": 2025,
+            "doy": 340,
+            "created_ts": "2025-12-06T09:14:52.694894+02:00",
+            "users": {
+                "6334358984": {
+                    "tickets": [
+                        "SHYO2B"
+                    ]
+                },
+                "8580172681": {
+                    "tickets": [
+                        "E3R5U9"
+                    ]
+                },
+                "335889550": {
+                    "tickets": [
+                        "72FSKV"
+                    ]
+                },
+                "1235926236": {
+                    "tickets": [
+                        "BBHIOI"
+                    ]
+                },
+                "2046509176": {
+                    "tickets": [
+                        "0VTQWW"
+                    ]
+                },
+                "5255955572": {
+                    "tickets": [
+                        "TWEX5X"
+                    ]
+                }
+            },
+            "tickets": {
+                "SHYO2B": {
+                    "user_id": "6334358984",
+                    "username": "@iComeBack_L2",
+                    "tusername": "iComeBack_L2",
+                    "bet": 7.7,
+                    "ts": "2025-12-06T09:14:52.698907+02:00"
+                },
+                "E3R5U9": {
+                    "user_id": "8580172681",
+                    "username": "@NoNameNPC524",
+                    "tusername": "NoNameNPC524",
+                    "bet": 1304.0,
+                    "ts": "2025-12-06T10:42:23.493327+02:00"
+                },
+                "72FSKV": {
+                    "user_id": "335889550",
+                    "username": "@SUPERSTAR1701",
+                    "tusername": "SUPERSTAR1701",
+                    "bet": 30.0,
+                    "ts": "2025-12-06T12:11:45.577563+02:00"
+                },
+                "BBHIOI": {
+                    "user_id": "1235926236",
+                    "username": "@BairactarS",
+                    "tusername": "BairactarS",
+                    "bet": 15.0,
+                    "ts": "2025-12-06T12:12:31.794866+02:00"
+                },
+                "0VTQWW": {
+                    "user_id": "2046509176",
+                    "username": "@Kristi_31_12",
+                    "tusername": "Kristi_31_12",
+                    "bet": 25.0,
+                    "ts": "2025-12-06T12:51:01.048087+02:00"
+                },
+                "TWEX5X": {
+                    "user_id": "5255955572",
+                    "username": "@sapfirohka",
+                    "tusername": "sapfirohka",
+                    "bet": 5.0,
+                    "ts": "2025-12-06T12:52:34.227049+02:00"
+                }
+            },
+            "announce_sent": false,
+            "stats_posted": false,
+            "draw_done": false
+        },
+        "2025-343": {
+            "year": 2025,
+            "doy": 343,
+            "created_ts": "2025-12-09T09:24:59.196234+02:00",
+            "users": {
+                "8580172681": {
+                    "tickets": [
+                        "G7LK91"
+                    ]
+                },
+                "7422963854": {
+                    "tickets": [
+                        "C52RL0"
+                    ]
+                }
+            },
+            "tickets": {
+                "G7LK91": {
+                    "user_id": "8580172681",
+                    "username": "@NoNameNPC524",
+                    "tusername": "NoNameNPC524",
+                    "bet": 1170.0,
+                    "ts": "2025-12-09T09:24:59.200246+02:00"
+                },
+                "C52RL0": {
+                    "user_id": "7422963854",
+                    "username": "@dandelion_O25",
+                    "tusername": "dandelion_O25",
+                    "bet": 50.0,
+                    "ts": "2025-12-09T09:27:16.599798+02:00"
+                }
+            },
+            "announce_sent": false,
+            "stats_posted": false,
+            "draw_done": false
+        }
+    }
+}

@@ -1,0 +1,1267 @@
+{
+    "-1001258389047": {
+        "7377211250": {
+            "username": "Денис",
+            "telegram_username": "deniking_ya",
+            "balance": 152.5,
+            "daily_earned": 0.5,
+            "last_reset": "2025-12-09",
+            "rank": "Авторитет",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь",
+                    "Торговый павильон"
+                ],
+                "Кафе": [
+                    "Кафе у дороги",
+                    "Кафе-бар",
+                    "Кофейный бутик"
+                ],
+                "Книжный магазин": [
+                    "Уголок книг"
+                ],
+                "Интим-шоп": [
+                    "Палатка с резиновыми писюнами"
+                ],
+                "Пекарня": [
+                    "Домашняя выпечка"
+                ],
+                "Фитнес-клуб": [
+                    "Тренажёрный зал"
+                ],
+                "Салон красоты": [
+                    "Парикмахерская"
+                ]
+            },
+            "empire_name": "Денчик😎",
+            "last_business_purchase": "2025-12-08T13:09:23.624232+02:00",
+            "positions": [
+                {
+                    "id": "75d65c5e-29c4-4c66-b00e-612596c64db0",
+                    "type": "long",
+                    "amount": 1.0,
+                    "entry_price": 1.3,
+                    "margin": 1.3,
+                    "pnl": 0.41,
+                    "stop_loss": null,
+                    "take_profit": 2.0,
+                    "open_time": "2025-12-09T06:14:04.083587",
+                    "closed": false
+                }
+            ]
+        },
+        "7422963854": {
+            "username": "Оля",
+            "telegram_username": "dandelion0_25",
+            "balance": 592.2,
+            "daily_earned": 1.3,
+            "last_reset": "2025-12-09",
+            "rank": "Магнат",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь",
+                    "Торговый павильон"
+                ],
+                "Книжный магазин": [
+                    "Уголок книг",
+                    "Книжный склад",
+                    "Литературный салон"
+                ],
+                "Кафе": [
+                    "Кафе у дороги"
+                ],
+                "Пекарня": [
+                    "Домашняя выпечка"
+                ],
+                "Интим-шоп": [
+                    "Палатка с резиновыми писюнами",
+                    "Премиум бутик для взрослых",
+                    "Магазин интимной продукции"
+                ],
+                "Салон красоты": [
+                    "Парикмахерская"
+                ],
+                "Автосервис": [
+                    "Гаражный ремонт",
+                    "Премиум-автосервис"
+                ],
+                "Ювелирный магазин": [
+                    "Лавка украшений"
+                ],
+                "Фитнес-клуб": [
+                    "Тренажёрный зал"
+                ],
+                "Ресторан": [
+                    "Городской ресторан"
+                ],
+                "Такси-сервис": [
+                    "Местное такси"
+                ],
+                "Судоходная компания": [
+                    "Морской флот"
+                ],
+                "Коворкинг": [
+                    "Бизнес-хаб"
+                ],
+                "Телеканал": [
+                    "Региональное ТВ"
+                ],
+                "Банк": [
+                    "Международный банк"
+                ],
+                "Игровая студия": [
+                    "АА-студия"
+                ]
+            },
+            "empire_name": "❣️ПЕРФЕЙХУЯЧЕСТВО❣️",
+            "last_business_purchase": "2025-12-08T09:52:46.947147+02:00",
+            "positions": [
+                {
+                    "id": "38e637ca-de3f-4c47-b6af-1e6d9432d3eb",
+                    "type": "long",
+                    "amount": 50.0,
+                    "entry_price": 1.3,
+                    "margin": 65.0,
+                    "pnl": 20.5,
+                    "stop_loss": null,
+                    "take_profit": null,
+                    "open_time": "2025-12-09T05:59:09.955787",
+                    "closed": false
+                },
+                {
+                    "id": "2e1ef233-e819-4426-b1c1-0d2628306193",
+                    "type": "long",
+                    "amount": 50.0,
+                    "entry_price": 1.3,
+                    "margin": 65.0,
+                    "pnl": 20.5,
+                    "stop_loss": null,
+                    "take_profit": null,
+                    "open_time": "2025-12-09T06:05:30.268375",
+                    "closed": false
+                },
+                {
+                    "id": "459f8ffc-ac71-4fa7-8a49-59323af31a35",
+                    "type": "long",
+                    "amount": 100.0,
+                    "entry_price": 1.55,
+                    "margin": 155.0,
+                    "pnl": 16.0,
+                    "stop_loss": null,
+                    "take_profit": null,
+                    "open_time": "2025-12-09T07:15:01.261442",
+                    "closed": false
+                }
+            ]
+        },
+        "2046509176": {
+            "username": "♤KRISTI♤",
+            "telegram_username": "Kristi_31_12",
+            "balance": 1322.5,
+            "daily_earned": 0.8,
+            "last_reset": "2025-12-09",
+            "rank": "Авторитет",
+            "businesses": {
+                "Ювелирный магазин": [
+                    "Лавка украшений"
+                ],
+                "Кафе": [
+                    "Кафе у дороги"
+                ],
+                "Коворкинг": [
+                    "Бизнес-хаб"
+                ],
+                "Ресторан": [
+                    "Мишленовский ресторан"
+                ],
+                "Гостиница": [
+                    "Пятизвёздочный курорт"
+                ],
+                "Торговый центр": [
+                    "Мега-молл"
+                ]
+            },
+            "empire_name": "Кристиан",
+            "last_business_purchase": "2025-12-08T23:17:51.649056+02:00",
+            "positions": [
+                {
+                    "id": "107b0565-985b-4f86-968f-de646bb273a6",
+                    "type": "long",
+                    "amount": 2.0,
+                    "entry_price": 3.03,
+                    "margin": 6.06,
+                    "pnl": -2.64,
+                    "stop_loss": null,
+                    "take_profit": 6.1,
+                    "open_time": "2025-12-08T19:23:27.048635",
+                    "closed": false
+                }
+            ]
+        },
+        "7370462265": {
+            "username": "Krisztiána",
+            "telegram_username": "Kristalik_31",
+            "balance": 26.9,
+            "daily_earned": 4.5,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "429303989": {
+            "username": "Марька",
+            "telegram_username": "MariannaChan",
+            "balance": 10.1,
+            "daily_earned": 0.0,
+            "last_reset": "2025-09-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8036935909": {
+            "username": "P̷̸̶̧̺̩̼̺͍̎̎̅̈̓̐́̕ͅ ̵̵̛̩͉̖̮̝̣̗̟̼̘̇̄̑͗͂̐̒̓̇̽෴B҉l҉a҉c҉k҉",
+            "telegram_username": "BlackWateR1986",
+            "balance": 508.5,
+            "daily_earned": 0.6,
+            "last_reset": "2025-12-09",
+            "rank": "Стажер",
+            "businesses": {
+                "Кафе": [
+                    "Кафе у дороги",
+                    "Кафе-бар"
+                ]
+            },
+            "empire_name": "КарТеЛЬ",
+            "last_business_purchase": "2025-12-08T23:54:25.431471+02:00"
+        },
+        "411349679": {
+            "username": "Эд 🐼",
+            "telegram_username": "Panda_Ed",
+            "balance": 1643.9,
+            "daily_earned": 1.9,
+            "last_reset": "2025-12-08",
+            "rank": "Чемпион",
+            "businesses": {
+                "Кафе": [
+                    "Кафе у дороги",
+                    "Кафе-бар",
+                    "Кофейный бутик"
+                ],
+                "Ресторан": [
+                    "Мишленовский ресторан",
+                    "Городской ресторан",
+                    "Закусочная"
+                ],
+                "Фитнес-клуб": [
+                    "Спортивный комплекс",
+                    "Фитнес-центр",
+                    "Тренажёрный зал"
+                ]
+            },
+            "empire_name": "BiznesPanda",
+            "last_business_purchase": "2025-12-08T23:14:27.588410+02:00"
+        },
+        "7425966502": {
+            "username": "Tera 👻",
+            "telegram_username": "Tera_666",
+            "balance": 0.1,
+            "daily_earned": 0.8,
+            "last_reset": "2025-10-13",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5507838809": {
+            "username": "А я из Харькова 😝",
+            "telegram_username": "from_kharkov_bot",
+            "balance": 0.1,
+            "daily_earned": 0.0,
+            "last_reset": "2025-09-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5255955572": {
+            "username": "Алёна",
+            "telegram_username": "sapfirohka",
+            "balance": 54.53,
+            "daily_earned": 2.7,
+            "last_reset": "2025-12-08",
+            "rank": "Подмастерье",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь",
+                    "Торговый павильон"
+                ],
+                "Кафе": [
+                    "Кафе у дороги",
+                    "Кафе-бар",
+                    "Кофейный бутик"
+                ],
+                "Интим-шоп": [
+                    "Магазин интимной продукции",
+                    "Палатка с резиновыми писюнами",
+                    "Премиум бутик для взрослых"
+                ],
+                "Книжный магазин": [
+                    "Уголок книг"
+                ]
+            },
+            "empire_name": "Империя",
+            "last_business_purchase": "2025-12-09T07:15:14.471488+02:00",
+            "positions": []
+        },
+        "6139884009": {
+            "username": "ℙ𝔼ℝ𝔽",
+            "telegram_username": "none",
+            "balance": 7.8,
+            "daily_earned": 1.6,
+            "last_reset": "2025-09-20",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8064726586": {
+            "username": "Оля",
+            "telegram_username": "none",
+            "balance": 0.2,
+            "daily_earned": 1.0,
+            "last_reset": "2025-11-06",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7693701341": {
+            "username": "Юра",
+            "telegram_username": "none",
+            "balance": 5.2,
+            "daily_earned": 0.7,
+            "last_reset": "2025-09-10",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "691071281": {
+            "username": "Ольга",
+            "telegram_username": "none",
+            "balance": 7.8,
+            "daily_earned": 0.5,
+            "last_reset": "2025-12-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7595342069": {
+            "username": "Саня Скитч",
+            "telegram_username": "none",
+            "balance": 0.1,
+            "daily_earned": 0.5,
+            "last_reset": "2025-09-20",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7460279077": {
+            "username": "Кирило",
+            "telegram_username": "none",
+            "balance": 8.2,
+            "daily_earned": 1.4,
+            "last_reset": "2025-12-07",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "335889550": {
+            "username": "Валерий",
+            "telegram_username": "SUPERSTAR1701",
+            "balance": 123.8,
+            "daily_earned": 1.9,
+            "last_reset": "2025-12-08",
+            "rank": "Авторитет",
+            "businesses": {
+                "Пекарня": [
+                    "Мини-пекарня"
+                ],
+                "Кафе": [
+                    "Кафе-бар"
+                ],
+                "Интим-шоп": [
+                    "Премиум бутик для взрослых"
+                ],
+                "Салон красоты": [
+                    "Премиум-спа"
+                ],
+                "Автосервис": [
+                    "Премиум-автосервис"
+                ],
+                "Ювелирный магазин": [
+                    "Ювелирная мастерская"
+                ],
+                "Гостиница": [
+                    "Отель"
+                ]
+            },
+            "empire_name": "Нехуясебевселюдям",
+            "last_business_purchase": "2025-12-08T16:17:18.965565+02:00"
+        },
+        "824869930": {
+            "username": "Юлия",
+            "telegram_username": "grica23",
+            "balance": 1.1,
+            "daily_earned": 1.0,
+            "last_reset": "2025-09-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "599534493": {
+            "username": "Марья",
+            "telegram_username": "marianna2213",
+            "balance": 3.7,
+            "daily_earned": 1.2,
+            "last_reset": "2025-11-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6682709380": {
+            "username": "Влад",
+            "telegram_username": "manfred1225",
+            "balance": 114.5,
+            "daily_earned": 1.1,
+            "last_reset": "2025-10-27",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "369909600": {
+            "username": "Tera",
+            "telegram_username": "Tera_6666",
+            "balance": 102.8,
+            "daily_earned": 2.0,
+            "last_reset": "2025-12-09",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8429922697": {
+            "username": "Энцо",
+            "telegram_username": "Halliluaev",
+            "balance": 0.3,
+            "daily_earned": 0.2,
+            "last_reset": "2025-09-09",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5872598291": {
+            "username": "Юля Совуля🦉",
+            "telegram_username": "Yuliya_sova92",
+            "balance": 137.7,
+            "daily_earned": 0.2,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "460965843": {
+            "username": "Alina",
+            "telegram_username": "none",
+            "balance": 35.7,
+            "daily_earned": 0.4,
+            "last_reset": "2025-12-05",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7409280005": {
+            "username": "Дмитрий",
+            "telegram_username": "Dmitriy7355",
+            "balance": 17.7,
+            "daily_earned": 1.0,
+            "last_reset": "2025-12-05",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6050294032": {
+            "username": "Карина🍿 ✨",
+            "telegram_username": "Iron_daughter",
+            "balance": 0.9,
+            "daily_earned": 0.8,
+            "last_reset": "2025-09-13",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6587125053": {
+            "username": "Миша",
+            "telegram_username": "mrmixaplay",
+            "balance": 2.3,
+            "daily_earned": 0.5,
+            "last_reset": "2025-10-05",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "767954471": {
+            "username": "Serhii",
+            "telegram_username": "Shrek358",
+            "balance": 0.7,
+            "daily_earned": 0.6,
+            "last_reset": "2025-09-16",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "319332875": {
+            "username": "Саня Скитч",
+            "telegram_username": "skit4_ua",
+            "balance": 331.6,
+            "daily_earned": 0.8,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8058416424": {
+            "username": "Стасик",
+            "telegram_username": "stasikrog",
+            "balance": 2.5,
+            "daily_earned": 0.7,
+            "last_reset": "2025-10-13",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1365336458": {
+            "username": "Minmur",
+            "telegram_username": "Minmur123",
+            "balance": 15.3,
+            "daily_earned": 0.2,
+            "last_reset": "2025-12-06",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1970207998": {
+            "username": "KYTSHIZA",
+            "telegram_username": "none",
+            "balance": 2.4,
+            "daily_earned": 0.3,
+            "last_reset": "2025-10-01",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "583790994": {
+            "username": "Александер",
+            "telegram_username": "Alex1111qwerty",
+            "balance": 2.3,
+            "daily_earned": 0.8,
+            "last_reset": "2025-11-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "797492231": {
+            "username": "Tetiana",
+            "telegram_username": "none",
+            "balance": 0.1,
+            "daily_earned": 3.0,
+            "last_reset": "2025-09-23",
+            "rank": "Стажер",
+            "businesses": {},
+            "empire_name": "Шелезяка"
+        },
+        "735163143": {
+            "username": "O",
+            "telegram_username": "none",
+            "balance": 138.4,
+            "daily_earned": 0.1,
+            "last_reset": "2025-12-09",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7164634668": {
+            "username": "🙂",
+            "telegram_username": "Gartomasi",
+            "balance": 1.0,
+            "daily_earned": 0.9,
+            "last_reset": "2025-09-21",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1508137425": {
+            "username": "Александра",
+            "telegram_username": "none",
+            "balance": 0.7,
+            "daily_earned": 0.6,
+            "last_reset": "2025-09-22",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1228411328": {
+            "username": "amid",
+            "telegram_username": "none",
+            "balance": 0.9,
+            "daily_earned": 0.8,
+            "last_reset": "2025-09-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7613343143": {
+            "username": "SkY",
+            "telegram_username": "Skyslavi",
+            "balance": 0.5,
+            "daily_earned": 0.4,
+            "last_reset": "2025-09-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "845445305": {
+            "username": "Liliya",
+            "telegram_username": "Lilia1079",
+            "balance": 0.9,
+            "daily_earned": 0.8,
+            "last_reset": "2025-09-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7702656339": {
+            "username": "Анна",
+            "telegram_username": "annasolor",
+            "balance": 4.3,
+            "daily_earned": 0.4,
+            "last_reset": "2025-11-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6063095786": {
+            "username": "Денис",
+            "telegram_username": "Dmitrii888777l",
+            "balance": 1023.8,
+            "daily_earned": 0.1,
+            "last_reset": "2025-11-24",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "391930286": {
+            "username": "︎ ︎ ︎︎ ︎ ︎︎︎ ︎ ︎ ︎ ︎ МАКС︎ ︎︎ ︎ ︎ ︎ ︎︎ ︎ ︎ ︎",
+            "telegram_username": "maaakc_31",
+            "balance": 16.2,
+            "daily_earned": 4.0,
+            "last_reset": "2025-09-29",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5432689006": {
+            "username": "Дімон",
+            "telegram_username": "Dmr_fox",
+            "balance": 0.8,
+            "daily_earned": 0.7,
+            "last_reset": "2025-09-30",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5185567387": {
+            "username": "Лёля",
+            "telegram_username": "Lelik2930",
+            "balance": 0.1,
+            "daily_earned": 0.4,
+            "last_reset": "2025-10-27",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "818969111": {
+            "username": "Dima",
+            "telegram_username": "Dimon1777",
+            "balance": 0.6,
+            "daily_earned": 0.5,
+            "last_reset": "2025-09-30",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "853167856": {
+            "username": "Aлександр",
+            "telegram_username": "sanixx64",
+            "balance": 0.2,
+            "daily_earned": 0.1,
+            "last_reset": "2025-10-01",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6334358984": {
+            "username": "𝖎𝕮𝖔𝖒𝖊𝕭𝖆𝖈𝒌",
+            "telegram_username": "iComeBack_LineageII",
+            "balance": 124.6,
+            "daily_earned": 3.0,
+            "last_reset": "2025-12-08",
+            "rank": "Вершитель судеб",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь",
+                    "Торговый павильон"
+                ],
+                "Кафе": [
+                    "Кафе у дороги",
+                    "Кафе-бар",
+                    "Кофейный бутик"
+                ],
+                "Книжный магазин": [
+                    "Уголок книг",
+                    "Книжный склад",
+                    "Литературный салон"
+                ],
+                "Интим-шоп": [
+                    "Палатка с резиновыми писюнами",
+                    "Магазин интимной продукции"
+                ],
+                "Пекарня": [
+                    "Мини-пекарня"
+                ]
+            },
+            "empire_name": "𝖎𝕮𝖔𝖒𝖊𝕭𝖆𝖈𝒌 😈",
+            "last_business_purchase": "2025-12-08T23:20:11.485782+02:00"
+        },
+        "885037928": {
+            "username": "Ярослав🇺🇦",
+            "telegram_username": "none",
+            "balance": 0.4,
+            "daily_earned": 0.3,
+            "last_reset": "2025-10-05",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "288728772": {
+            "username": "Рос",
+            "telegram_username": "rstslw",
+            "balance": 0.3,
+            "daily_earned": 0.2,
+            "last_reset": "2025-10-10",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7297021052": {
+            "username": "🐭",
+            "telegram_username": "none",
+            "balance": 8.7,
+            "daily_earned": 1.5,
+            "last_reset": "2025-11-19",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "694960560": {
+            "username": "𝐀𝐌𝐈𝐍𝐀 👩🏼‍🦱",
+            "telegram_username": "avdiuninaamina",
+            "balance": 0.2,
+            "daily_earned": 0.1,
+            "last_reset": "2025-10-16",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6351148460": {
+            "username": "Vvvvv",
+            "telegram_username": "andr_03101119",
+            "balance": 0.8,
+            "daily_earned": 0.7,
+            "last_reset": "2025-10-18",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6029276584": {
+            "username": "Любовь",
+            "telegram_username": "dEWFDPOtQ",
+            "balance": 0.2,
+            "daily_earned": 0.1,
+            "last_reset": "2025-10-19",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8067792937": {
+            "username": "Альона",
+            "telegram_username": "Sergevna095",
+            "balance": 0.6,
+            "daily_earned": 0.5,
+            "last_reset": "2025-10-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8319192075": {
+            "username": "Олександр",
+            "telegram_username": "Hextom",
+            "balance": 1.0,
+            "daily_earned": 0.5,
+            "last_reset": "2025-12-07",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1262592990": {
+            "username": "Arisha🩰",
+            "telegram_username": "pyps_Arisha",
+            "balance": 0.9,
+            "daily_earned": 0.8,
+            "last_reset": "2025-10-27",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "8297273718": {
+            "username": "Вик",
+            "telegram_username": "none",
+            "balance": 1.0,
+            "daily_earned": 0.9,
+            "last_reset": "2025-11-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7507716508": {
+            "username": "Дима",
+            "telegram_username": "none",
+            "balance": 32.9,
+            "daily_earned": 0.1,
+            "last_reset": "2025-12-09",
+            "rank": "Ремесленник",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь"
+                ],
+                "Кафе": [
+                    "Кафе у дороги"
+                ],
+                "Книжный магазин": [
+                    "Уголок книг"
+                ]
+            },
+            "empire_name": "Имерия",
+            "last_business_purchase": "2025-12-08T13:39:25.993700+02:00",
+            "positions": [
+                {
+                    "id": "6816fb9e-ed1e-412e-bbee-dda1329578e9",
+                    "type": "long",
+                    "amount": 3.0,
+                    "entry_price": 1.55,
+                    "margin": 4.65,
+                    "pnl": 0.48,
+                    "stop_loss": null,
+                    "take_profit": null,
+                    "open_time": "2025-12-09T06:46:21.421949",
+                    "closed": false
+                }
+            ]
+        },
+        "5104805798": {
+            "username": "Ірина",
+            "telegram_username": "Irinanitg",
+            "balance": 1242.1,
+            "daily_earned": 2.2,
+            "last_reset": "2025-12-08",
+            "rank": "Магнат",
+            "businesses": {
+                "Кафе": [
+                    "Кафе-бар"
+                ],
+                "Интим-шоп": [
+                    "Палатка с резиновыми писюнами"
+                ],
+                "Книжный магазин": [
+                    "Литературный салон"
+                ],
+                "Автосервис": [
+                    "Премиум-автосервис"
+                ]
+            },
+            "empire_name": "х@ипинательство",
+            "last_business_purchase": "2025-12-08T13:12:20.269213+02:00"
+        },
+        "1178571732": {
+            "username": "Алексей",
+            "telegram_username": "AlexTeslenkoTYT",
+            "balance": 0.6,
+            "daily_earned": 0.5,
+            "last_reset": "2025-11-12",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "208025138": {
+            "username": "mr.sol",
+            "telegram_username": "mrsol7788",
+            "balance": 8.6,
+            "daily_earned": 1.3,
+            "last_reset": "2025-11-19",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5264776397": {
+            "username": "JAM🌶️JAM",
+            "telegram_username": "JAMJaVeLi",
+            "balance": 15.3,
+            "daily_earned": 0.8,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1962117405": {
+            "username": "Aléx@ndęr",
+            "telegram_username": "none",
+            "balance": 10.1,
+            "daily_earned": 0.1,
+            "last_reset": "2025-12-09",
+            "rank": "Новичок",
+            "businesses": {
+                "Кафе": [
+                    "Кафе у дороги"
+                ],
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Торговый павильон"
+                ],
+                "Интим-шоп": [
+                    "Магазин интимной продукции"
+                ]
+            },
+            "empire_name": "ЛАБИАН",
+            "last_business_purchase": "2025-12-08T17:44:57.060899+02:00"
+        },
+        "8580172681": {
+            "username": "No Name",
+            "telegram_username": "none",
+            "balance": 53001.7,
+            "daily_earned": 0.6,
+            "last_reset": "2025-12-04",
+            "rank": "Новичок",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск",
+                    "Мини-ларь",
+                    "Торговый павильон"
+                ]
+            },
+            "empire_name": "👀",
+            "last_business_purchase": "2025-12-08T19:05:32.869144+02:00"
+        },
+        "792924313": {
+            "username": "Koro Ms",
+            "telegram_username": "KORO_MS",
+            "balance": 1.1,
+            "daily_earned": 0.6,
+            "last_reset": "2025-12-04",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1992438638": {
+            "username": "Natalia",
+            "telegram_username": "none",
+            "balance": 4.1,
+            "daily_earned": 0.7,
+            "last_reset": "2025-11-24",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7511785710": {
+            "username": "Dimka",
+            "telegram_username": "none",
+            "balance": 0.7,
+            "daily_earned": 0.6,
+            "last_reset": "2025-11-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "818654467": {
+            "username": "Глеб",
+            "telegram_username": "Haguell",
+            "balance": 0.8,
+            "daily_earned": 0.7,
+            "last_reset": "2025-11-23",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6822969666": {
+            "username": "dl",
+            "telegram_username": "none",
+            "balance": 0.2,
+            "daily_earned": 0.1,
+            "last_reset": "2025-11-26",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5261022117": {
+            "username": "Елена",
+            "telegram_username": "Olena_Olenina",
+            "balance": 2.2,
+            "daily_earned": 2.1,
+            "last_reset": "2025-11-26",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7766484145": {
+            "username": "Doca",
+            "telegram_username": "Doca089",
+            "balance": 0.3,
+            "daily_earned": 0.2,
+            "last_reset": "2025-11-26",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5848649268": {
+            "username": "𝕷𝖊ͥ𝖌𝖊ͣ𝖓ͫ𝖉",
+            "telegram_username": "iComeBack_L2L",
+            "balance": 1.5,
+            "daily_earned": 1.5,
+            "last_reset": "2025-12-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "5463774750": {
+            "username": "N",
+            "telegram_username": "ntl3303",
+            "balance": 0.0,
+            "daily_earned": 0.0,
+            "last_reset": "2025-12-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1235926236": {
+            "username": "QWERTY",
+            "telegram_username": "BairactarS",
+            "balance": 2.0,
+            "daily_earned": 1.9,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": "МАФИЯНЕСПИТ"
+        },
+        "798234895": {
+            "username": "𝔸𝕣𝕚𝕟𝕒 𝕄𝕚",
+            "telegram_username": "Arina_Mi_17",
+            "balance": 0.4,
+            "daily_earned": 0.4,
+            "last_reset": "2025-12-03",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7824242537": {
+            "username": "Дмитрий",
+            "telegram_username": "none",
+            "balance": 0.8,
+            "daily_earned": 1.3,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "6338253403": {
+            "username": "Борис Харків",
+            "telegram_username": "none",
+            "balance": 0.9,
+            "daily_earned": 1.2,
+            "last_reset": "2025-12-08",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "1365336458": {
+        "1365336458": {
+            "username": "Minmur",
+            "telegram_username": "Minmur123",
+            "balance": 5.3,
+            "daily_earned": 5.3,
+            "last_reset": "2025-09-12",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "-1002577539044": {
+        "702050243": {
+            "username": "Кирилл",
+            "telegram_username": "none",
+            "balance": 0.6,
+            "daily_earned": 0.6,
+            "last_reset": "2025-09-13",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "1185048972": {
+            "username": "Andrew",
+            "telegram_username": "T3000_V1",
+            "balance": 0.4,
+            "daily_earned": 0.4,
+            "last_reset": "2025-10-02",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7953580735": {
+            "username": "💙💛Temuch💙💛",
+            "telegram_username": "Sobako_Dyka",
+            "balance": 0.0,
+            "daily_earned": 0.0,
+            "last_reset": "2025-11-29",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "-1002572062568": {
+        "649020258": {
+            "username": "Николаевич",
+            "telegram_username": "Nikolaevich777777777",
+            "balance": 0.5,
+            "daily_earned": 0.5,
+            "last_reset": "2025-09-26",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "6351148460": {
+        "6351148460": {
+            "username": "Vvvvv",
+            "telegram_username": "andr_03101119",
+            "balance": 0.7,
+            "daily_earned": 0.7,
+            "last_reset": "2025-10-18",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "6848416503": {
+        "6848416503": {
+            "username": "Dddd",
+            "telegram_username": "vvvb_dpntrpbgf",
+            "balance": 0.0,
+            "daily_earned": 0.0,
+            "last_reset": "2025-10-18",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "2046509176": {
+        "2046509176": {
+            "username": "♤KRISTI♤",
+            "telegram_username": "Kristi_31_12",
+            "balance": 1.3,
+            "daily_earned": 0.7,
+            "last_reset": "2025-11-27",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "335889550": {
+        "335889550": {
+            "username": "Валерий Викторович",
+            "telegram_username": "SUPERSTAR1701",
+            "balance": 13.3,
+            "daily_earned": 0.8,
+            "last_reset": "2025-12-08",
+            "rank": "Магнат",
+            "businesses": {
+                "Такси-сервис": [
+                    "Городская сеть"
+                ]
+            },
+            "empire_name": null,
+            "last_business_purchase": "2025-12-08T23:14:04.605757+02:00"
+        }
+    },
+    "1235926236": {
+        "1235926236": {
+            "username": "QWERTY",
+            "telegram_username": "BairactarS",
+            "balance": 62.8,
+            "daily_earned": 1.2,
+            "last_reset": "2025-12-09",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    },
+    "792924313": {
+        "792924313": {
+            "username": "Koro Ms",
+            "telegram_username": "KORO_MS",
+            "balance": 7.6,
+            "daily_earned": 2.4,
+            "last_reset": "2025-12-08",
+            "rank": "Специалист",
+            "businesses": {
+                "Ларёк": [
+                    "Уличный киоск"
+                ],
+                "Кафе": [
+                    "Кафе у дороги"
+                ]
+            },
+            "empire_name": null,
+            "last_business_purchase": "2025-12-08T17:10:32.674893+02:00"
+        }
+    },
+    "-1001975940661": {
+        "1087968824": {
+            "username": "Group",
+            "telegram_username": "GroupAnonymousBot",
+            "balance": 0.0,
+            "daily_earned": 0.0,
+            "last_reset": "2025-12-07",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        },
+        "7377211250": {
+            "username": "Денис",
+            "telegram_username": "deniking_ya",
+            "balance": 0.0,
+            "daily_earned": 0.0,
+            "last_reset": "2025-12-07",
+            "rank": null,
+            "businesses": {},
+            "empire_name": null
+        }
+    }
+}

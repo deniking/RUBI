@@ -1,0 +1,403 @@
+{
+    "Ларёк": {
+        "rank": "Новичок",
+        "levels": [
+            {"name": "Уличный киоск", "cost": 20, "income": 0.2, "loss_chance": 1.0, "loss_amount": 2},
+            {"name": "Мини-ларь", "cost": 50, "income": 0.5, "loss_chance": 0.15, "loss_amount": 5},
+            {"name": "Торговый павильон", "cost": 100, "income": 1.0, "loss_chance": 0.18, "loss_amount": 10}
+        ]
+    },
+    "Кафе": {
+        "rank": "Стажер",
+        "levels": [
+            {"name": "Кафе у дороги", "cost": 30, "income": 0.3, "loss_chance": 0.11, "loss_amount": 3},
+            {"name": "Кафе-бар", "cost": 80, "income": 0.8, "loss_chance": 0.16, "loss_amount": 8},
+            {"name": "Кофейный бутик", "cost": 150, "income": 1.5, "loss_chance": 0.19, "loss_amount": 15}
+        ]
+    },
+    "Книжный магазин": {
+        "rank": "Ученик",
+        "levels": [
+            {"name": "Уголок книг", "cost": 40, "income": 0.4, "loss_chance": 0.12, "loss_amount": 4},
+            {"name": "Книжный склад", "cost": 100, "income": 1.0, "loss_chance": 0.14, "loss_amount": 10},
+            {"name": "Литературный салон", "cost": 200, "income": 2.0, "loss_chance": 0.18, "loss_amount": 20}
+        ]
+    },
+    "Интим-шоп": {
+    "rank": "Подмастерье",
+    "levels": [
+        {"name": "Палатка с резиновыми писюнами", "cost": 50, "income": 0.5, "loss_chance": 0.13, "loss_amount": 5},
+        {"name": "Магазин интимной продукции", "cost": 120, "income": 1.2, "loss_chance": 0.15, "loss_amount": 12},
+        {"name": "Премиум бутик для взрослых", "cost": 250, "income": 2.5, "loss_chance": 0.19, "loss_amount": 25}
+    ]
+},
+
+    "Пекарня": {
+        "rank": "Ремесленник",
+        "levels": [
+            {"name": "Домашняя выпечка", "cost": 60, "income": 0.6, "loss_chance": 0.1, "loss_amount": 6},
+            {"name": "Мини-пекарня", "cost": 140, "income": 1.4, "loss_chance": 0.16, "loss_amount": 14},
+            {"name": "Кондитерская", "cost": 300, "income": 3.0, "loss_chance": 0.2, "loss_amount": 30}
+        ]
+    },
+    "Салон красоты": {
+        "rank": "Специалист",
+        "levels": [
+            {"name": "Парикмахерская", "cost": 70, "income": 0.7, "loss_chance": 0.11, "loss_amount": 7},
+            {"name": "Салон стиля", "cost": 160, "income": 1.6, "loss_chance": 0.14, "loss_amount": 16},
+            {"name": "Премиум-спа", "cost": 350, "income": 3.5, "loss_chance": 0.18, "loss_amount": 35}
+        ]
+    },
+    "Автосервис": {
+        "rank": "Мастер",
+        "levels": [
+            {"name": "Гаражный ремонт", "cost": 80, "income": 0.8, "loss_chance": 0.12, "loss_amount": 8},
+            {"name": "Автоцентр", "cost": 180, "income": 1.8, "loss_chance": 0.15, "loss_amount": 18},
+            {"name": "Премиум-автосервис", "cost": 400, "income": 4.0, "loss_chance": 0.19, "loss_amount": 40}
+        ]
+    },
+    "Ювелирный магазин": {
+        "rank": "Эксперт",
+        "levels": [
+            {"name": "Лавка украшений", "cost": 90, "income": 0.9, "loss_chance": 0.13, "loss_amount": 9},
+            {"name": "Ювелирная мастерская", "cost": 200, "income": 2.0, "loss_chance": 0.16, "loss_amount": 20},
+            {"name": "Элитный бутик", "cost": 450, "income": 4.5, "loss_chance": 0.2, "loss_amount": 45}
+        ]
+    },
+    "Фитнес-клуб": {
+        "rank": "Ветеран",
+        "levels": [
+            {"name": "Тренажёрный зал", "cost": 100, "income": 1.0, "loss_chance": 0.1, "loss_amount": 10},
+            {"name": "Фитнес-центр", "cost": 220, "income": 2.2, "loss_chance": 0.14, "loss_amount": 22},
+            {"name": "Спортивный комплекс", "cost": 500, "income": 5.0, "loss_chance": 0.18, "loss_amount": 50}
+        ]
+    },
+    "Коворкинг": {
+        "rank": "Знаток",
+        "levels": [
+            {"name": "Рабочий угол", "cost": 120, "income": 1.2, "loss_chance": 0.11, "loss_amount": 12},
+            {"name": "Коворкинг-офис", "cost": 250, "income": 2.5, "loss_chance": 0.15, "loss_amount": 25},
+            {"name": "Бизнес-хаб", "cost": 550, "income": 5.5, "loss_chance": 0.19, "loss_amount": 55}
+        ]
+    },
+    "Ресторан": {
+        "rank": "Гуру",
+        "levels": [
+            {"name": "Закусочная", "cost": 140, "income": 1.4, "loss_chance": 0.12, "loss_amount": 14},
+            {"name": "Городской ресторан", "cost": 300, "income": 3.0, "loss_chance": 0.16, "loss_amount": 30},
+            {"name": "Мишленовский ресторан", "cost": 600, "income": 6.0, "loss_chance": 0.2, "loss_amount": 60}
+        ]
+    },
+    "Гостиница": {
+        "rank": "Мудрец",
+        "levels": [
+            {"name": "Мотель", "cost": 160, "income": 1.6, "loss_chance": 0.13, "loss_amount": 16},
+            {"name": "Отель", "cost": 350, "income": 3.5, "loss_chance": 0.14, "loss_amount": 35},
+            {"name": "Пятизвёздочный курорт", "cost": 700, "income": 7.0, "loss_chance": 0.18, "loss_amount": 70}
+        ]
+    },
+    "Киностудия": {
+        "rank": "Светило",
+        "levels": [
+            {"name": "Любительская студия", "cost": 180, "income": 1.8, "loss_chance": 0.1, "loss_amount": 18},
+            {"name": "Фильмопроизводство", "cost": 400, "income": 4.0, "loss_chance": 0.15, "loss_amount": 40},
+            {"name": "Голливудская студия", "cost": 800, "income": 8.0, "loss_chance": 0.19, "loss_amount": 80}
+        ]
+    },
+    "Торговый центр": {
+        "rank": "Авторитет",
+        "levels": [
+            {"name": "Магазинный ряд", "cost": 200, "income": 2.0, "loss_chance": 0.11, "loss_amount": 20},
+            {"name": "Молл", "cost": 450, "income": 4.5, "loss_chance": 0.16, "loss_amount": 45},
+            {"name": "Мега-молл", "cost": 900, "income": 9.0, "loss_chance": 0.2, "loss_amount": 90}
+        ]
+    },
+    "Такси-сервис": {
+        "rank": "Лидер",
+        "levels": [
+            {"name": "Местное такси", "cost": 230, "income": 2.3, "loss_chance": 0.12, "loss_amount": 23},
+            {"name": "Городская сеть", "cost": 500, "income": 5.0, "loss_chance": 0.14, "loss_amount": 50},
+            {"name": "Международный сервис", "cost": 1000, "income": 10.0, "loss_chance": 0.18, "loss_amount": 100}
+        ]
+    },
+    "Судоходная компания": {
+        "rank": "Капитан",
+        "levels": [
+            {"name": "Речные перевозки", "cost": 260, "income": 2.6, "loss_chance": 0.13, "loss_amount": 26},
+            {"name": "Морской флот", "cost": 550, "income": 5.5, "loss_chance": 0.15, "loss_amount": 55},
+            {"name": "Океанский лайнер", "cost": 1100, "income": 11.0, "loss_chance": 0.19, "loss_amount": 110}
+        ]
+    },
+    "Авиакомпания": {
+        "rank": "Командор",
+        "levels": [
+            {"name": "Частные перелёты", "cost": 300, "income": 3.0, "loss_chance": 0.1, "loss_amount": 30},
+            {"name": "Региональные рейсы", "cost": 650, "income": 6.5, "loss_chance": 0.16, "loss_amount": 65},
+            {"name": "Международный перевозчик", "cost": 1300, "income": 13.0, "loss_chance": 0.2, "loss_amount": 130}
+        ]
+    },
+    "Строительная фирма": {
+        "rank": "Генерал",
+        "levels": [
+            {"name": "Малый подряд", "cost": 350, "income": 3.5, "loss_chance": 0.11, "loss_amount": 35},
+            {"name": "Городские проекты", "cost": 750, "income": 7.5, "loss_chance": 0.14, "loss_amount": 75},
+            {"name": "Небоскрёбы", "cost": 1500, "income": 15.0, "loss_chance": 0.18, "loss_amount": 150}
+        ]
+    },
+    "Нефтяная компания": {
+        "rank": "Маршал",
+        "levels": [
+            {"name": "Месторождение", "cost": 400, "income": 4.0, "loss_chance": 0.12, "loss_amount": 40},
+            {"name": "Буровая платформа", "cost": 850, "income": 8.5, "loss_chance": 0.15, "loss_amount": 85},
+            {"name": "Нефтяной гигант", "cost": 1700, "income": 17.0, "loss_chance": 0.19, "loss_amount": 170}
+        ]
+    },
+    "Стадион": {
+        "rank": "Чемпион",
+        "levels": [
+            {"name": "Местный стадион", "cost": 450, "income": 4.5, "loss_chance": 0.13, "loss_amount": 45},
+            {"name": "Городская арена", "cost": 900, "income": 9.0, "loss_chance": 0.16, "loss_amount": 90},
+            {"name": "Олимпийский комплекс", "cost": 1800, "income": 18.0, "loss_chance": 0.2, "loss_amount": 180}
+        ]
+    },
+    "Телеканал": {
+        "rank": "Герой",
+        "levels": [
+            {"name": "Локальный канал", "cost": 500, "income": 5.0, "loss_chance": 0.1, "loss_amount": 50},
+            {"name": "Региональное ТВ", "cost": 1000, "income": 10.0, "loss_chance": 0.14, "loss_amount": 100},
+            {"name": "Глобальная сеть", "cost": 2000, "income": 20.0, "loss_chance": 0.18, "loss_amount": 200}
+        ]
+    },
+    "Музыкальный лейбл": {
+        "rank": "Легенда",
+        "levels": [
+            {"name": "Инди-студия", "cost": 550, "income": 5.5, "loss_chance": 0.11, "loss_amount": 55},
+            {"name": "Поп-лейбл", "cost": 1100, "income": 11.0, "loss_chance": 0.15, "loss_amount": 110},
+            {"name": "Мировая сцена", "cost": 2200, "income": 22.0, "loss_chance": 0.19, "loss_amount": 220}
+        ]
+    },
+    "Театр": {
+        "rank": "Маэстро",
+        "levels": [
+            {"name": "Местная сцена", "cost": 600, "income": 6.0, "loss_chance": 0.12, "loss_amount": 60},
+            {"name": "Городской театр", "cost": 1200, "income": 12.0, "loss_chance": 0.16, "loss_amount": 120},
+            {"name": "Оперный дом", "cost": 2400, "income": 24.0, "loss_chance": 0.2, "loss_amount": 240}
+        ]
+    },
+    "Игровая студия": {
+        "rank": "Виртуоз",
+        "levels": [
+            {"name": "Инди-игры", "cost": 650, "income": 6.5, "loss_chance": 0.13, "loss_amount": 65},
+            {"name": "АА-студия", "cost": 1300, "income": 13.0, "loss_chance": 0.14, "loss_amount": 130},
+            {"name": "Трипл-А разработчик", "cost": 2600, "income": 26.0, "loss_chance": 0.18, "loss_amount": 260}
+        ]
+    },
+    "Банк": {
+        "rank": "Магнат",
+        "levels": [
+            {"name": "Местный филиал", "cost": 700, "income": 7.0, "loss_chance": 0.1, "loss_amount": 70},
+            {"name": "Региональный банк", "cost": 1400, "income": 14.0, "loss_chance": 0.15, "loss_amount": 140},
+            {"name": "Международный банк", "cost": 2800, "income": 28.0, "loss_chance": 0.19, "loss_amount": 280}
+        ]
+    },
+    "Винодельня": {
+        "rank": "Барон",
+        "levels": [
+            {"name": "Малый виноградник", "cost": 750, "income": 7.5, "loss_chance": 0.11, "loss_amount": 75},
+            {"name": "Винный завод", "cost": 1500, "income": 15.0, "loss_chance": 0.16, "loss_amount": 150},
+            {"name": "Элитное шато", "cost": 3000, "income": 30.0, "loss_chance": 0.2, "loss_amount": 300}
+        ]
+    },
+    "Модный дом": {
+        "rank": "Граф",
+        "levels": [
+            {"name": "Ателье", "cost": 800, "income": 8.0, "loss_chance": 0.12, "loss_amount": 80},
+            {"name": "Бренд одежды", "cost": 1600, "income": 16.0, "loss_chance": 0.14, "loss_amount": 160},
+            {"name": "Кутюр", "cost": 3200, "income": 32.0, "loss_chance": 0.18, "loss_amount": 320}
+        ]
+    },
+    "Яхт-клуб": {
+        "rank": "Герцог",
+        "levels": [
+            {"name": "Местная пристань", "cost": 850, "income": 8.5, "loss_chance": 0.13, "loss_amount": 85},
+            {"name": "Яхтенный порт", "cost": 1700, "income": 17.0, "loss_chance": 0.15, "loss_amount": 170},
+            {"name": "Элитный клуб", "cost": 3400, "income": 34.0, "loss_chance": 0.19, "loss_amount": 340}
+        ]
+    },
+    "Казино": {
+        "rank": "Принц",
+        "levels": [
+            {"name": "Игровой зал", "cost": 900, "income": 9.0, "loss_chance": 0.1, "loss_amount": 90},
+            {"name": "Казино-отель", "cost": 1800, "income": 18.0, "loss_chance": 0.16, "loss_amount": 180},
+            {"name": "Лас-Вегас", "cost": 3600, "income": 36.0, "loss_chance": 0.2, "loss_amount": 360}
+        ]
+    },
+    "Добыча золота": {
+        "rank": "Король",
+        "levels": [
+            {"name": "Малый прииск", "cost": 950, "income": 9.5, "loss_chance": 0.11, "loss_amount": 95},
+            {"name": "Золотой рудник", "cost": 1900, "income": 19.0, "loss_chance": 0.14, "loss_amount": 190},
+            {"name": "Глобальная добыча", "cost": 3800, "income": 38.0, "loss_chance": 0.18, "loss_amount": 380}
+        ]
+    },
+    "Технологическая корпорация": {
+        "rank": "Император",
+        "levels": [
+            {"name": "Стартап", "cost": 1000, "income": 10.0, "loss_chance": 0.12, "loss_amount": 100},
+            {"name": "Тех-компания", "cost": 2000, "income": 20.0, "loss_chance": 0.15, "loss_amount": 200},
+            {"name": "Глобальный гигант", "cost": 4000, "income": 40.0, "loss_chance": 0.19, "loss_amount": 400}
+        ]
+    },
+    "Космическое агентство": {
+        "rank": "Титан",
+        "levels": [
+            {"name": "Ракетный стартап", "cost": 1100, "income": 11.0, "loss_chance": 0.13, "loss_amount": 110},
+            {"name": "Орбитальные запуски", "cost": 2200, "income": 22.0, "loss_chance": 0.16, "loss_amount": 220},
+            {"name": "Межпланетные миссии", "cost": 4400, "income": 44.0, "loss_chance": 0.2, "loss_amount": 440}
+        ]
+    },
+    "Горнодобывающая империя": {
+        "rank": "Коллос",
+        "levels": [
+            {"name": "Шахта", "cost": 1200, "income": 12.0, "loss_chance": 0.1, "loss_amount": 120},
+            {"name": "Карьер", "cost": 2400, "income": 24.0, "loss_chance": 0.14, "loss_amount": 240},
+            {"name": "Глобальная добыча", "cost": 4800, "income": 48.0, "loss_chance": 0.18, "loss_amount": 480}
+        ]
+    },
+    "Энергетическая компания": {
+        "rank": "Громовержец",
+        "levels": [
+            {"name": "Ветряная ферма", "cost": 1300, "income": 13.0, "loss_chance": 0.11, "loss_amount": 130},
+            {"name": "Солнечная станция", "cost": 2600, "income": 26.0, "loss_chance": 0.15, "loss_amount": 260},
+            {"name": "Ядерный реактор", "cost": 5200, "income": 52.0, "loss_chance": 0.19, "loss_amount": 520}
+        ]
+    },
+    "Биотехнологическая лаборатория": {
+        "rank": "Феникс",
+        "levels": [
+            {"name": "Малая лаборатория", "cost": 1400, "income": 14.0, "loss_chance": 0.12, "loss_amount": 140},
+            {"name": "Исследовательский центр", "cost": 2800, "income": 28.0, "loss_chance": 0.16, "loss_amount": 280},
+            {"name": "Глобальная биотех-корпорация", "cost": 5600, "income": 56.0, "loss_chance": 0.2, "loss_amount": 560}
+        ]
+    },
+    "Киберспортивная арена": {
+        "rank": "Дракон",
+        "levels": [
+            {"name": "Локальная арена", "cost": 1500, "income": 15.0, "loss_chance": 0.13, "loss_amount": 150},
+            {"name": "Региональный турнирный центр", "cost": 3000, "income": 30.0, "loss_chance": 0.14, "loss_amount": 300},
+            {"name": "Мировая киберспортивная лига", "cost": 6000, "income": 60.0, "loss_chance": 0.18, "loss_amount": 600}
+        ]
+    },
+    "Исследовательский институт": {
+        "rank": "Магистр",
+        "levels": [
+            {"name": "Научная лаборатория", "cost": 1700, "income": 17.0, "loss_chance": 0.1, "loss_amount": 170},
+            {"name": "Институт исследований", "cost": 3400, "income": 34.0, "loss_chance": 0.15, "loss_amount": 340},
+            {"name": "Глобальный научный центр", "cost": 6800, "income": 68.0, "loss_chance": 0.19, "loss_amount": 680}
+        ]
+    },
+    "Медиа-империя": {
+        "rank": "Оракул",
+        "levels": [
+            {"name": "Местная газета", "cost": 1900, "income": 19.0, "loss_chance": 0.11, "loss_amount": 190},
+            {"name": "Медиа-холдинг", "cost": 3800, "income": 38.0, "loss_chance": 0.16, "loss_amount": 380},
+            {"name": "Глобальная медиа-сеть", "cost": 7600, "income": 76.0, "loss_chance": 0.2, "loss_amount": 760}
+        ]
+    },
+    "Фармацевтическая компания": {
+        "rank": "Алхимик",
+        "levels": [
+            {"name": "Аптека", "cost": 2100, "income": 21.0, "loss_chance": 0.12, "loss_amount": 210},
+            {"name": "Фармацевтическая лаборатория", "cost": 4200, "income": 42.0, "loss_chance": 0.14, "loss_amount": 420},
+            {"name": "Мировой фармацевтический гигант", "cost": 8400, "income": 84.0, "loss_chance": 0.18, "loss_amount": 840}
+        ]
+    },
+    "Криптовалютная биржа": {
+        "rank": "Архонт",
+        "levels": [
+            {"name": "Малая биржа", "cost": 2300, "income": 23.0, "loss_chance": 0.13, "loss_amount": 230},
+            {"name": "Региональная платформа", "cost": 4600, "income": 46.0, "loss_chance": 0.15, "loss_amount": 460},
+            {"name": "Глобальная криптобиржа", "cost": 9200, "income": 92.0, "loss_chance": 0.19, "loss_amount": 920}
+        ]
+    },
+    "Логистическая компания": {
+        "rank": "Стратег",
+        "levels": [
+            {"name": "Местная доставка", "cost": 2500, "income": 25.0, "loss_chance": 0.1, "loss_amount": 250},
+            {"name": "Региональная логистика", "cost": 5000, "income": 50.0, "loss_chance": 0.16, "loss_amount": 500},
+            {"name": "Мировая логистическая сеть", "cost": 10000, "income": 100.0, "loss_chance": 0.2, "loss_amount": 1000}
+        ]
+    },
+    "Инвестиционный фонд": {
+        "rank": "Патриарх",
+        "levels": [
+            {"name": "Малый фонд", "cost": 2700, "income": 27.0, "loss_chance": 0.11, "loss_amount": 270},
+            {"name": "Региональный фонд", "cost": 5400, "income": 54.0, "loss_chance": 0.14, "loss_amount": 540},
+            {"name": "Глобальный инвестфонд", "cost": 10800, "income": 108.0, "loss_chance": 0.18, "loss_amount": 1080}
+        ]
+    },
+    "Мировая торговая сеть": {
+        "rank": "Монарх",
+        "levels": [
+            {"name": "Торговая площадка", "cost": 2900, "income": 29.0, "loss_chance": 0.12, "loss_amount": 290},
+            {"name": "Международная сеть", "cost": 5800, "income": 58.0, "loss_chance": 0.15, "loss_amount": 580},
+            {"name": "Глобальный рынок", "cost": 11600, "income": 116.0, "loss_chance": 0.19, "loss_amount": 1160}
+        ]
+    },
+    "Креативное агентство": {
+        "rank": "Творец",
+        "levels": [
+            {"name": "Малое агентство", "cost": 3100, "income": 31.0, "loss_chance": 0.13, "loss_amount": 310},
+            {"name": "Креативная студия", "cost": 6200, "income": 62.0, "loss_chance": 0.16, "loss_amount": 620},
+            {"name": "Мировое агентство", "cost": 12400, "income": 124.0, "loss_chance": 0.2, "loss_amount": 1240}
+        ]
+    },
+    "Экологическая корпорация": {
+        "rank": "Божество",
+        "levels": [
+            {"name": "Зелёный стартап", "cost": 3300, "income": 33.0, "loss_chance": 0.1, "loss_amount": 330},
+            {"name": "Эко-компания", "cost": 6600, "income": 66.0, "loss_chance": 0.14, "loss_amount": 660},
+            {"name": "Глобальная эко-империя", "cost": 13200, "income": 132.0, "loss_chance": 0.18, "loss_amount": 1320}
+        ]
+    },
+    "Космическая корпорация": {
+        "rank": "Космос",
+        "levels": [
+            {"name": "Космический стартап", "cost": 3500, "income": 35.0, "loss_chance": 0.11, "loss_amount": 350},
+            {"name": "Орбитальная компания", "cost": 7000, "income": 70.0, "loss_chance": 0.15, "loss_amount": 700},
+            {"name": "Межзвёздная корпорация", "cost": 14000, "income": 140.0, "loss_chance": 0.19, "loss_amount": 1400}
+        ]
+    },
+    "Квантовая лаборатория": {
+        "rank": "Вечный",
+        "levels": [
+            {"name": "Квантовая мастерская", "cost": 3800, "income": 38.0, "loss_chance": 0.12, "loss_amount": 380},
+            {"name": "Квантовый центр", "cost": 7600, "income": 76.0, "loss_chance": 0.16, "loss_amount": 760},
+            {"name": "Квантовая империя", "cost": 15200, "income": 152.0, "loss_chance": 0.2, "loss_amount": 1520}
+        ]
+    },
+    "Астрофизический центр": {
+        "rank": "Звездный владыка",
+        "levels": [
+            {"name": "Обсерватория", "cost": 4100, "income": 41.0, "loss_chance": 0.13, "loss_amount": 410},
+            {"name": "Астрофизическая лаборатория", "cost": 8200, "income": 82.0, "loss_chance": 0.14, "loss_amount": 820},
+            {"name": "Межгалактический центр", "cost": 16400, "income": 164.0, "loss_chance": 0.18, "loss_amount": 1640}
+        ]
+    },
+    "Космическая верфь": {
+        "rank": "Первопроходец",
+        "levels": [
+            {"name": "Малая верфь", "cost": 4500, "income": 45.0, "loss_chance": 0.1, "loss_amount": 450},
+            {"name": "Космическая станция", "cost": 9000, "income": 90.0, "loss_chance": 0.15, "loss_amount": 900},
+            {"name": "Галактическая верфь", "cost": 18000, "income": 180.0, "loss_chance": 0.19, "loss_amount": 1800}
+        ]
+    },
+    "Межзвёздная империя": {
+        "rank": "Вершитель судеб",
+        "levels": [
+            {"name": "Космическая колония", "cost": 5000, "income": 50.0, "loss_chance": 0.11, "loss_amount": 500},
+            {"name": "Планетарная сеть", "cost": 10000, "income": 100.0, "loss_chance": 0.16, "loss_amount": 1000},
+            {"name": "Галактическая империя", "cost": 20000, "income": 200.0, "loss_chance": 0.2, "loss_amount": 2000}
+        ]
+    }
+}
